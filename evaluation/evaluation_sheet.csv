@@ -1,0 +1,77 @@
+case_id,urgency,route,article_ids,citation_count,had_kb_citation,awaiting_human_end,latency_sec,escalation_status,case_update_status,final_preview
+CASE-1001,critical,escalation,KB-001|KB-002,2,True,False,0.092,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Engineering
+Reason: Urgency critical; category availability
+Manager s"
+CASE-1002,high,standard,KB-005,1,True,False,0.069,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-005]
+SLA breach risk: none
+
+Based on retrieved articles [KB-005]: follow section 'General' in [KB"
+CASE-1003,medium,standard,KB-003|KB-006,2,True,False,0.065,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-003], [KB-006]
+SLA breach risk: warning
+
+Based on retrieved articles [KB-003], [KB-006]: follow s"
+CASE-1004,high,standard,KB-001|KB-002,2,True,False,0.067,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-001], [KB-002]
+SLA breach risk: none
+
+Based on retrieved articles [KB-001], [KB-002], [KB-001]: f"
+CASE-1005,medium,standard,KB-004,1,True,False,0.062,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-004]
+SLA breach risk: breached
+
+Based on retrieved articles [KB-004]: follow section 'General' in"
+CASE-1006,low,specialist,KB-007,1,True,False,0.036,,,This request appears outside supported product scope. Provide a polite limitation response and clarify which product family applies.
+CASE-1007,critical,escalation,KB-003|KB-006,2,True,False,0.067,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Engineering
+Reason: Urgency critical; category availability
+Manager s"
+CASE-1008,medium,specialist,KB-001|KB-002,2,True,False,0.062,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Specialist
+Reason: Specialist queue: complex or insufficient evidence"
+CASE-1009,medium,specialist,KB-007,1,True,False,0.073,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Specialist
+Reason: Specialist queue: complex or insufficient evidence"
+CASE-1010,high,standard,KB-005,1,True,False,0.074,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-005]
+SLA breach risk: none
+
+Based on retrieved articles [KB-005]: follow section 'General' in [KB"
+CASE-1011,high,escalation,KB-003|KB-006,2,True,False,0.06,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Engineering
+Reason: Urgency high; category general_technical
+Manager "
+CASE-1012,medium,standard,KB-004,1,True,False,0.055,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-004]
+SLA breach risk: breached
+
+Based on retrieved articles [KB-004]: follow section 'General' in"
+CASE-1013,critical,escalation,KB-007,1,True,False,0.057,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Engineering
+Reason: Urgency critical; category availability
+Manager s"
+CASE-1014,medium,specialist,KB-001|KB-002,2,True,False,0.061,approved,,"=== Escalation APPROVED (simulated — not executed in production) ===
+Proposal tier: Tier 2 Specialist
+Reason: Specialist queue: complex or insufficient evidence"
+CASE-1015,medium,standard,KB-003|KB-006,2,True,False,0.067,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-003], [KB-006]
+SLA breach risk: breached
+
+Based on retrieved articles [KB-006], [KB-003]: follow "
+CASE-1016,medium,standard,KB-005,1,True,False,0.067,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-005]
+SLA breach risk: none
+
+Based on retrieved articles [KB-005]: follow section 'General' in [KB"
+CASE-1017,high,standard,KB-007,1,True,False,0.052,,approved,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-007]
+SLA breach risk: warning
+
+Based on retrieved articles [KB-007]: follow section 'General' in "
+CASE-1018,low,standard,KB-001|KB-002,2,True,False,0.035,,,"=== CX Copilot Response (simulated) ===
+Knowledge sources: [KB-001], [KB-002]
+SLA breach risk: breached
+
+Based on retrieved articles [KB-001], [KB-002], [KB-001"

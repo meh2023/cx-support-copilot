@@ -1,0 +1,9 @@
+.venv/
+.env
+chroma_db/
+data/checkpoints.sqlite
+data/checkpoints.sqlite-*
+agent-tools/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,1 @@
+"""CX Support Copilot — LangGraph + RAG training prototype."""

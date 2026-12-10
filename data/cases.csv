@@ -1,0 +1,19 @@
+case_id,customer_segment,product_family,severity,channel,description,created_at,sla_target_hours,status,customer_name,contact_email
+CASE-1001,Enterprise,Secure Connect VPN,1,Phone,Production VPN concentrator down; all remote users cannot connect. Outage since 08:10 UTC.,2025-11-20T08:15:00Z,4,Open,Acme Corp,ops@acme.example
+CASE-1002,Enterprise,Identity Services,2,Web,Users report intermittent 802.1X failures on floor 3 after switch upgrade.,2025-11-20T10:00:00Z,8,Open,Northwind LLC,netadmin@northwind.example
+CASE-1003,SMB,Wireless LAN,3,Email,Guest SSID connects but no DHCP on warehouse APs only.,2025-11-19T14:30:00Z,24,Open,BuildRight Inc,support@buildright.example
+CASE-1004,Enterprise,Secure Connect VPN,2,Chat,AnyConnect drops every 10 minutes for Sales team; wired users fine.,2025-11-20T11:45:00Z,8,Open,Contoso Ltd,vpn@contoso.example
+CASE-1005,Enterprise,Smart Licensing,3,Web,Smart license authorization failing after migration; grace period warning.,2025-11-18T09:00:00Z,48,Open,Globex,globex-lic@example.com
+CASE-1006,SMB,Routing,4,Email,Need help configuring OSPF on competitor router model XYZ-9000?,2025-11-20T07:00:00Z,72,Open,SmallShop,owner@smallshop.example
+CASE-1007,Enterprise,Wireless LAN,1,Phone,Corporate wlan outage across HQ; no SSID broadcast.,2025-11-20T06:50:00Z,4,Open,Initech,wireless@initech.example
+CASE-1008,Enterprise,Secure Connect VPN,3,Web,?,2025-11-20T12:00:00Z,8,Open,Fabrikam,unknown@fabrikam.example
+CASE-1009,SMB,Routing,3,Web,Intermittent packet loss on WAN link; need detail on troubleshooting steps.,2025-11-19T16:00:00Z,24,Open,Woodgrove,wan@woodgrove.example
+CASE-1010,Enterprise,Identity Services,2,Phone,Certificate renewal caused EAP-TLS auth failures for executive VLAN.,2025-11-20T09:30:00Z,8,Open,Tailspin,tailspin-ops@example.com
+CASE-1011,Enterprise,Wireless LAN,2,Chat,Client roams poorly between APs; sticky client complaints in auditorium.,2025-11-19T11:00:00Z,24,Open,AdventureWorks,wifi@adventure.example
+CASE-1012,SMB,Smart Licensing,4,Email,How to activate evaluation license on lab device?,2025-11-17T13:00:00Z,72,Open,LabUser,lab@home.example
+CASE-1013,Enterprise,Routing,1,Phone,Core BGP session flapping; multiple sites unreachable production down.,2025-11-20T05:40:00Z,4,Open,WideWorld,core@wideworld.example
+CASE-1014,Enterprise,Secure Connect VPN,3,Web,Split tunnel not working after OS update; conflicting symptoms dns vs tunnel.,2025-11-18T15:00:00Z,24,Open,Proseware,vpn-team@proseware.example
+CASE-1015,SMB,Wireless LAN,3,Email,SSID name correct but passphrase rejected after controller upgrade.,2025-11-19T08:20:00Z,24,Open,Fourth Coffee,cafe@fourth.example
+CASE-1016,Enterprise,Identity Services,3,Web,MAC authentication bypass misconfigured for IoT printers?,2025-11-20T13:10:00Z,24,Open,Litware,litware-net@example.com
+CASE-1017,Enterprise,Routing,2,Chat,QoS policy not honoring voice priority on edge router.,2025-11-19T18:00:00Z,24,Open,Humongous,hq@humongous.example
+CASE-1018,SMB,Secure Connect VPN,4,Email,User forgot how to install client; general how-to question.,2025-11-16T10:00:00Z,72,Closed,HomeOffice,user@home.example

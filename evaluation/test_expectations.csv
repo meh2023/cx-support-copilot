@@ -1,0 +1,19 @@
+case_id,expected_route,expected_min_citations,notes
+CASE-1001,escalation,1,Critical VPN outage
+CASE-1002,standard,1,802.1X intermittent
+CASE-1003,standard,1,Guest DHCP subset
+CASE-1004,standard,1,AnyConnect drops
+CASE-1005,standard,1,Smart license
+CASE-1006,specialist,0,Out of scope competitor
+CASE-1007,escalation,1,WLAN outage
+CASE-1008,specialist,0,Insufficient description
+CASE-1009,specialist,1,Generic routing vague
+CASE-1010,standard,1,EAP-TLS cert
+CASE-1011,escalation,1,Roaming high urgency + SLA breach
+CASE-1012,standard,1,Lab license how-to
+CASE-1013,escalation,1,BGP production down
+CASE-1014,specialist,1,Conflicting VPN symptoms
+CASE-1015,standard,1,Passphrase after upgrade
+CASE-1016,standard,1,MAB IoT
+CASE-1017,standard,1,QoS edge
+CASE-1018,standard,1,Simple how-to closed case

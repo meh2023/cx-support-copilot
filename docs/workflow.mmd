@@ -1,0 +1,25 @@
+flowchart TD
+    intake["Intake + mask PII"] --> classification["Classification"]
+    classification --> retrieval["Knowledge search tool"]
+    retrieval --> sla["SLA lookup tool"]
+    sla --> recommendation["Grounded recommendation"]
+    recommendation --> set_route["Set route"]
+
+    set_route -->|standard| compose["Compose response"]
+    set_route -->|specialist| specialist["Specialist review"]
+    set_route -->|escalation| esc_prep["Escalation prep tool"]
+    set_route -->|error| err["Error response"]
+
+    compose --> case_prep["Case update prep"]
+    case_prep -->|needs approval| hitl{{"Human approval\n(interrupt)"}}
+    case_prep -->|closed / skip| end1([END])
+
+    esc_prep --> hitl
+    specialist -->|out of scope| end2([END])
+    specialist -->|escalation draft| hitl
+
+    hitl -->|escalation approved| post_esc["Post-approval response"]
+    hitl -->|case update approved| end3([END])
+    hitl -->|rejected / info| end4([END])
+    post_esc --> end5([END])
+    err --> end6([END])
